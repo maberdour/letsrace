@@ -1,70 +1,5 @@
 [
   {
-    "id": "cfef5eb7",
-    "name": "British Cycling Pathway Development Centre Circuit - Shrewsbury #8",
-    "type": "Road",
-    "region": "West Midlands",
-    "venue": "Sundorne Sports Village, Shropshire",
-    "postcode": null,
-    "date": "2026-11-25",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/341990/british-cycling-pathway-development-centre-circuit---shrewsbury-8",
-    "source": "Google Sheet",
-    "last_updated": "2026-10-16T01:15:25.000Z"
-  },
-  {
-    "id": "d75e8bbd",
-    "name": "CCA Carlisle Winter Club Cluster of Coaching (Circuit ) #9",
-    "type": "Road",
-    "region": "North West",
-    "venue": "Carlisle Cycle Circuit, Carlisle",
-    "postcode": null,
-    "date": "2026-11-26",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/340810/cca-carlisle-winter-club-cluster-of-coaching-circuit--9",
-    "source": "Google Sheet",
-    "last_updated": "2026-09-29T07:08:00.000Z"
-  },
-  {
-    "id": "94559bf5",
-    "name": "British Cycling Pathway Development Centre Para-cycling Road - Leeds Brownlee Centre #1",
-    "type": "Road",
-    "region": "Yorkshire & Humber",
-    "venue": "Brownlee Centre Cycle Circuit, West Yorkshire",
-    "postcode": null,
-    "date": "2026-11-28",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/342613/british-cycling-pathway-development-centre-para-cycling-road---leeds-brownlee-centre-1",
-    "source": "Google Sheet",
-    "last_updated": "2026-11-03T03:15:25.000Z"
-  },
-  {
-    "id": "c2c163fb",
-    "name": "South East Club Cluster (Circuit) #2 - Preston Park, Brighton",
-    "type": "Road",
-    "region": "London & South East",
-    "venue": "Preston Park Velodrome, The Ride, Brighton",
-    "postcode": null,
-    "date": "2026-11-28",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/341609/south-east-club-cluster-circuit-2---preston-park-brighton",
-    "source": "Google Sheet",
-    "last_updated": "2026-09-29T07:08:00.000Z"
-  },
-  {
-    "id": "d77ecc6d",
-    "name": "British Cycling Pathway Development Centre Circuit - Palmer Park #9",
-    "type": "Road",
-    "region": "Central",
-    "venue": "Palmer Park Sports Stadium, Berkshire",
-    "postcode": null,
-    "date": "2026-11-30",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/342769/british-cycling-pathway-development-centre-circuit---palmer-park-9",
-    "source": "Google Sheet",
-    "last_updated": "2026-11-04T03:15:37.000Z"
-  },
-  {
     "id": "88be73e7",
     "name": "British Cycling Pathway Development Centre Circuit - Shrewsbury #9",
     "type": "Road",
@@ -156,15 +91,15 @@
     "last_updated": "2026-09-29T07:08:00.000Z"
   },
   {
-    "id": "aae5a3e9",
-    "name": "RFSA S1 | RAF Shawbury",
+    "id": "14f49272",
+    "name": "Regional Freestyle Academy - Session1 - RAF Shawbury",
     "type": "Road",
     "region": "West Midlands",
     "venue": "RAF Shawbury - Hanger 59, Shrewsbury",
     "postcode": null,
     "date": "2026-12-12",
     "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/343340/rfsa-s1--raf-shawbury",
+    "url": "https://www.britishcycling.org.uk/events/details/343340/regional-freestyle-academy---session1---raf-shawbury",
     "source": "Google Sheet",
     "last_updated": "2026-11-21T03:15:28.000Z"
   },
@@ -221,6 +156,19 @@
     "last_updated": "2026-09-29T07:08:00.000Z"
   },
   {
+    "id": "9ae9fff1",
+    "name": "Burlish Bike Park Santa Jam 2027!",
+    "type": "Road",
+    "region": "West Midlands",
+    "venue": "Burlish Bike Park, Worcestershire",
+    "postcode": null,
+    "date": "2026-12-20",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343422/burlish-bike-park-santa-jam-2027",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
     "id": "f73180ab",
     "name": "British Cycling Pathway Development Centre Circuit - Palmer Park #12",
     "type": "Road",
@@ -232,6 +180,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/342772/british-cycling-pathway-development-centre-circuit---palmer-park-12",
     "source": "Google Sheet",
     "last_updated": "2026-11-04T03:15:37.000Z"
+  },
+  {
+    "id": "c38571e0",
+    "name": "Holiday Off Road Challenge",
+    "type": "Road",
+    "region": "West Midlands",
+    "venue": "Ackers Adventure, Golden Hillock Rd, Small Heath, Birmingham",
+    "postcode": null,
+    "date": "2026-12-28",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343408/holiday-off-road-challenge",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-02T03:15:27.000Z"
   },
   {
     "id": "cb25d421",
@@ -247,6 +208,19 @@
     "last_updated": "2026-09-29T07:08:00.000Z"
   },
   {
+    "id": "ff1e0c7c",
+    "name": "CCA Carlisle Winter Club Cluster of Coaching (Circuit ) #13",
+    "type": "Road",
+    "region": "North West",
+    "venue": "Carlisle Cycle Circuit, Carlisle",
+    "postcode": null,
+    "date": "2027-01-14",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343423/cca-carlisle-winter-club-cluster-of-coaching-circuit--13",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
     "id": "206cba82",
     "name": "British Cycling Pathway Development Centre Para-cycling Road - Leeds Brownlee Centre #2",
     "type": "Road",
@@ -260,6 +234,32 @@
     "last_updated": "2026-11-03T03:15:25.000Z"
   },
   {
+    "id": "583b232b",
+    "name": "Chilly City Crits 2027 #1",
+    "type": "Road",
+    "region": "London & South East",
+    "venue": "Lee Valley VeloPark, London",
+    "postcode": null,
+    "date": "2027-01-16",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343459/chilly-city-crits-2027-1",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-01T03:15:25.000Z"
+  },
+  {
+    "id": "59e6dce6",
+    "name": "CCA Carlisle Winter Club Cluster of Coaching (Circuit ) #14",
+    "type": "Road",
+    "region": "North West",
+    "venue": "Carlisle Cycle Circuit, Carlisle",
+    "postcode": null,
+    "date": "2027-01-21",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343424/cca-carlisle-winter-club-cluster-of-coaching-circuit--14",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
     "id": "6ad647c4",
     "name": "South East Club Cluster (Circuit) #5 - Preston Park, Brighton",
     "type": "Road",
@@ -271,6 +271,45 @@
     "url": "https://www.britishcycling.org.uk/events/details/341612/south-east-club-cluster-circuit-5---preston-park-brighton",
     "source": "Google Sheet",
     "last_updated": "2026-09-29T07:08:00.000Z"
+  },
+  {
+    "id": "24a01062",
+    "name": "CCA Carlisle Winter Club Cluster of Coaching (Circuit ) #15",
+    "type": "Road",
+    "region": "North West",
+    "venue": "Carlisle Cycle Circuit, Carlisle",
+    "postcode": null,
+    "date": "2027-01-28",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343425/cca-carlisle-winter-club-cluster-of-coaching-circuit--15",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
+    "id": "03032aa3",
+    "name": "CCA Carlisle Winter Club Cluster of Coaching (Circuit ) #16",
+    "type": "Road",
+    "region": "North West",
+    "venue": "Carlisle Cycle Circuit, Carlisle",
+    "postcode": null,
+    "date": "2027-02-04",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343426/cca-carlisle-winter-club-cluster-of-coaching-circuit--16",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
+    "id": "703d7d5f",
+    "name": "Chilly City Crits 2027 #2",
+    "type": "Road",
+    "region": "London & South East",
+    "venue": "Lee Valley VeloPark, London",
+    "postcode": null,
+    "date": "2027-02-06",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343460/chilly-city-crits-2027-2",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-01T03:15:25.000Z"
   },
   {
     "id": "90762178",
@@ -299,6 +338,45 @@
     "last_updated": "2026-09-29T07:08:00.000Z"
   },
   {
+    "id": "3d47708b",
+    "name": "CCA Carlisle Winter Club Cluster of Coaching (Circuit ) #17",
+    "type": "Road",
+    "region": "North West",
+    "venue": "Carlisle Cycle Circuit, Carlisle",
+    "postcode": null,
+    "date": "2027-02-11",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343427/cca-carlisle-winter-club-cluster-of-coaching-circuit--17",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
+    "id": "b1f9a5d3",
+    "name": "CCA Carlisle Winter Club Cluster of Coaching (Circuit ) #18",
+    "type": "Road",
+    "region": "North West",
+    "venue": "Carlisle Cycle Circuit, Carlisle",
+    "postcode": null,
+    "date": "2027-02-18",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343428/cca-carlisle-winter-club-cluster-of-coaching-circuit--18",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
+    "id": "c6bf4876",
+    "name": "Chilly City Crits 2027 #3",
+    "type": "Road",
+    "region": "London & South East",
+    "venue": "Lee Valley VeloPark, London",
+    "postcode": null,
+    "date": "2027-02-20",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343461/chilly-city-crits-2027-3",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-01T03:15:25.000Z"
+  },
+  {
     "id": "19154835",
     "name": "South East Club Cluster (Circuit) #7 - Preston Park, Brighton",
     "type": "Road",
@@ -310,5 +388,83 @@
     "url": "https://www.britishcycling.org.uk/events/details/341614/south-east-club-cluster-circuit-7---preston-park-brighton-",
     "source": "Google Sheet",
     "last_updated": "2026-09-29T07:08:00.000Z"
+  },
+  {
+    "id": "46145795",
+    "name": "CCA Carlisle Winter Club Cluster of Coaching (Circuit ) #19",
+    "type": "Road",
+    "region": "North West",
+    "venue": "Carlisle Cycle Circuit, Carlisle",
+    "postcode": null,
+    "date": "2027-02-25",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343429/cca-carlisle-winter-club-cluster-of-coaching-circuit--19",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
+    "id": "ad7c4998",
+    "name": "CCA Carlisle Winter Club Cluster of Coaching (Circuit ) #20",
+    "type": "Road",
+    "region": "North West",
+    "venue": "Carlisle Cycle Circuit, Carlisle",
+    "postcode": null,
+    "date": "2027-03-04",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343430/cca-carlisle-winter-club-cluster-of-coaching-circuit--20",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
+    "id": "2353576f",
+    "name": "CCA Carlisle Winter Club Cluster of Coaching (Circuit ) #21",
+    "type": "Road",
+    "region": "North West",
+    "venue": "Carlisle Cycle Circuit, Carlisle",
+    "postcode": null,
+    "date": "2027-03-11",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343431/cca-carlisle-winter-club-cluster-of-coaching-circuit--21",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
+    "id": "7a55ece1",
+    "name": "Chilly City Crits 2027 #4",
+    "type": "Road",
+    "region": "London & South East",
+    "venue": "Lee Valley VeloPark, London",
+    "postcode": null,
+    "date": "2027-03-13",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343462/chilly-city-crits-2027-4",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-01T03:15:25.000Z"
+  },
+  {
+    "id": "1bca9470",
+    "name": "Lawford Youth Series at Curborough 27 #1",
+    "type": "Road",
+    "region": "West Midlands",
+    "venue": "Curborough Sprint Course, Lichfield",
+    "postcode": null,
+    "date": "2027-03-13",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/341437/lawford-youth-series-at-curborough-27-1",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
+    "id": "9d22e2b5",
+    "name": "CCA Carlisle Winter Club Cluster of Coaching (Circuit ) #22",
+    "type": "Road",
+    "region": "North West",
+    "venue": "Carlisle Cycle Circuit, Carlisle",
+    "postcode": null,
+    "date": "2027-03-18",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343432/cca-carlisle-winter-club-cluster-of-coaching-circuit--22",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-02T03:15:27.000Z"
   }
 ]
