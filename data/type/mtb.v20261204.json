@@ -1,57 +1,5 @@
 [
   {
-    "id": "d1571709",
-    "name": "Beicio Cymru Pathway Development Centres - XCO MTB - FoD",
-    "type": "MTB",
-    "region": "South",
-    "venue": "Forest of Dean Cycle Centre, Cannop, Coleford",
-    "postcode": null,
-    "date": "2026-11-29",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/340407/beicio-cymru-pathway-development-centres---xco-mtb---fod",
-    "source": "Google Sheet",
-    "last_updated": "2026-09-04T08:44:09.000Z"
-  },
-  {
-    "id": "2d52dbde",
-    "name": "Crickley Flyers Go-Ride Race Series Round 4",
-    "type": "MTB",
-    "region": "South",
-    "venue": "417 Bike Park, Gloucester",
-    "postcode": null,
-    "date": "2026-11-29",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/329539/crickley-flyers-go-ride-race-series-round-4-",
-    "source": "Google Sheet",
-    "last_updated": "2026-01-08T03:15:25.000Z"
-  },
-  {
-    "id": "5840e2e6",
-    "name": "Racers Guild Racing - Works Components Super Cup '26. Round 6, A&E..",
-    "type": "MTB",
-    "region": "West Midlands",
-    "venue": "Stile Cop, Staffordshire",
-    "postcode": null,
-    "date": "2026-11-29",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/342576/racers-guild-racing---works-components-super-cup-26-round-6-ae",
-    "source": "Google Sheet",
-    "last_updated": "2026-10-31T03:15:24.000Z"
-  },
-  {
-    "id": "cab2e0c1",
-    "name": "Woodlandriders racing winter series 2026-2027 Round 2",
-    "type": "MTB",
-    "region": "South West",
-    "venue": "Gawton Downhill, Tavistock",
-    "postcode": null,
-    "date": "2026-11-29",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/341668/woodlandriders-racing-winter-series-2026-2027-round-2",
-    "source": "Google Sheet",
-    "last_updated": "2026-10-01T01:15:25.000Z"
-  },
-  {
     "id": "a6b48cc8",
     "name": "100% Mini Downhill Dec 2026",
     "type": "MTB",
@@ -208,6 +156,19 @@
     "last_updated": "2026-09-12T01:15:25.000Z"
   },
   {
+    "id": "e762d1e3",
+    "name": "BRITISH CYCLING MTB-XC REGIONAL SCHOOL OF RACING #1 2027",
+    "type": "MTB",
+    "region": "Yorkshire & Humber",
+    "venue": "Leeds Urban Bike Park, West Yorkshire",
+    "postcode": null,
+    "date": "2027-01-30",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343491/british-cycling-mtb-xc-regional-school-of-racing-1-2027",
+    "source": "Google Sheet",
+    "last_updated": "2026-11-27T03:15:27.000Z"
+  },
+  {
     "id": "c1e44457",
     "name": "100% Mini Downhill January 2027",
     "type": "MTB",
@@ -325,6 +286,19 @@
     "last_updated": "2026-09-12T01:15:25.000Z"
   },
   {
+    "id": "24a60c84",
+    "name": "BRITISH CYCLING MTB-XC REGIONAL SCHOOL OF RACING #2 (FoD) 2027",
+    "type": "MTB",
+    "region": "South",
+    "venue": "Forest of Dean Cycle Centre, Cannop, Coleford",
+    "postcode": null,
+    "date": "2027-02-27",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343492/british-cycling-mtb-xc-regional-school-of-racing-2-fod-2027",
+    "source": "Google Sheet",
+    "last_updated": "2026-11-27T03:15:27.000Z"
+  },
+  {
     "id": "167247d4",
     "name": "100% Mini Downhill February 2027",
     "type": "MTB",
@@ -349,6 +323,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/340413/b-buddies-race-league-20262027-r7",
     "source": "Google Sheet",
     "last_updated": "2026-08-28T01:15:24.000Z"
+  },
+  {
+    "id": "376cea68",
+    "name": "BRITISH CYCLING MTB-XC REGIONAL SCHOOL OF RACING #3 (Cannock Chase) 2027",
+    "type": "MTB",
+    "region": "West Midlands",
+    "venue": "Birches Valley Forest Centre, Staffordshire",
+    "postcode": null,
+    "date": "2027-03-13",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343493/british-cycling-mtb-xc-regional-school-of-racing-3-cannock-chase-2027",
+    "source": "Google Sheet",
+    "last_updated": "2026-11-27T03:15:27.000Z"
   },
   {
     "id": "4d1e58d2",
