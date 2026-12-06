@@ -1,70 +1,5 @@
 [
   {
-    "id": "bc63632b",
-    "name": "British Cycling Pathway Development Centre BMX/SX - West Midlands #9 Telford",
-    "type": "BMX",
-    "region": "West Midlands",
-    "venue": "Telford Flyers, Telford",
-    "postcode": null,
-    "date": "2026-11-29",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/343238/british-cycling-pathway-development-centre-bmxsx---west-midlands-9-telford",
-    "source": "Google Sheet",
-    "last_updated": "2026-11-17T03:15:26.000Z"
-  },
-  {
-    "id": "e597523c",
-    "name": "Deep South 2026-27 Round 3",
-    "type": "BMX",
-    "region": "South",
-    "venue": "Andover BMX Track, Hampshire",
-    "postcode": null,
-    "date": "2026-11-29",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/342248/deep-south-2026-27-round-3",
-    "source": "Google Sheet",
-    "last_updated": "2026-10-20T01:15:24.000Z"
-  },
-  {
-    "id": "6326932a",
-    "name": "Peterborough winter series RD1",
-    "type": "BMX",
-    "region": "Eastern",
-    "venue": "Peterborough BMX Track, PETERBOROUGH",
-    "postcode": null,
-    "date": "2026-11-29",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/342219/peterborough-winter-series-rd1",
-    "source": "Google Sheet",
-    "last_updated": "2026-10-20T01:15:24.000Z"
-  },
-  {
-    "id": "ec33d24c",
-    "name": "Rock Up And Ride Roslin Pump Track R1",
-    "type": "BMX",
-    "region": "Scotland",
-    "venue": "Roslin Pump Track, Roslin",
-    "postcode": null,
-    "date": "2026-12-01",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/343114/rock-up-and-ride-roslin-pump-track-r1",
-    "source": "Google Sheet",
-    "last_updated": "2026-11-13T03:15:24.000Z"
-  },
-  {
-    "id": "1ecd1fca",
-    "name": "British Cycling Pathway Development Centre BMX - South Zone 1 26-27 FF #3",
-    "type": "BMX",
-    "region": "South",
-    "venue": "Gosport BMX Club, Hampshire",
-    "postcode": null,
-    "date": "2026-12-04",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/342253/british-cycling-pathway-development-centre-bmx---south-zone-1-26-27-ff-3",
-    "source": "Google Sheet",
-    "last_updated": "2026-10-21T01:15:26.000Z"
-  },
-  {
     "id": "64ba61f4",
     "name": "Birmingham BMX - Winter Series Round 2 2026/7",
     "type": "BMX",
@@ -104,6 +39,19 @@
     "last_updated": "2026-10-21T01:15:26.000Z"
   },
   {
+    "id": "093e2903",
+    "name": "Yorkshire and North East BMX Talent Development Centre (Coaching)",
+    "type": "BMX",
+    "region": "Yorkshire & Humber",
+    "venue": "Leeds Urban Bike PK, W.Yorkshire",
+    "postcode": null,
+    "date": "2026-12-06",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343640/yorkshire-and-north-east-bmx-talent-development-centre-coaching",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-01T03:15:25.000Z"
+  },
+  {
     "id": "497f5d1d",
     "name": "British Cycling Pathway Development Centre BMX - South Zone 1 26-27 FF #4",
     "type": "BMX",
@@ -115,6 +63,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/343486/british-cycling-pathway-development-centre-bmx---south-zone-1-26-27-ff-4",
     "source": "Google Sheet",
     "last_updated": "2026-11-27T03:15:27.000Z"
+  },
+  {
+    "id": "e1019663",
+    "name": "Aberdeenshire Pump Track Race Series - Ellon - Race 5",
+    "type": "BMX",
+    "region": "Scotland",
+    "venue": "Ellon Wheelpark, Aberdeenshire",
+    "postcode": null,
+    "date": "2026-12-12",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343241/aberdeenshire-pump-track-race-series---ellon---race-5",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-02T03:15:27.000Z"
   },
   {
     "id": "13e0cdbc",
