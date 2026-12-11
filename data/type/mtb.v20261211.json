@@ -1,31 +1,5 @@
 [
   {
-    "id": "a6b48cc8",
-    "name": "100% Mini Downhill Dec 2026",
-    "type": "MTB",
-    "region": "South",
-    "venue": "Pedalabikeaway Cycle Centre - Coleford, Coleford",
-    "postcode": null,
-    "date": "2026-12-06",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/336992/100-mini-downhill-dec-2026",
-    "source": "Google Sheet",
-    "last_updated": "2026-09-29T07:08:00.000Z"
-  },
-  {
-    "id": "77a2f2c1",
-    "name": "Delamere Forest MTB Club Youth Session - Dec 2026",
-    "type": "MTB",
-    "region": "North West",
-    "venue": "Delamere Forest, Cheshire",
-    "postcode": null,
-    "date": "2026-12-06",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/342952/delamere-forest-mtb-club-youth-session---dec-2026",
-    "source": "Google Sheet",
-    "last_updated": "2026-11-11T03:15:25.000Z"
-  },
-  {
     "id": "74fee45a",
     "name": "B-BUDDIES Race League 2026/2027 R4",
     "type": "MTB",

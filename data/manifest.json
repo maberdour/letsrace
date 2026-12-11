@@ -1,19 +1,19 @@
 {
   "type": {
-    "road": "/data/type/road.v20261210.json",
-    "track": "/data/type/track.v20261210.json",
-    "bmx": "/data/type/bmx.v20261210.json",
-    "mtb": "/data/type/mtb.v20261210.json",
-    "cyclo-cross": "/data/type/cyclo-cross.v20261210.json",
-    "speedway": "/data/type/speedway.v20261210.json",
-    "time-trial": "/data/type/time-trial.v20261210.json",
-    "hill-climb": "/data/type/hill-climb.v20261210.json"
+    "road": "/data/type/road.v20261211.json",
+    "track": "/data/type/track.v20261211.json",
+    "bmx": "/data/type/bmx.v20261211.json",
+    "mtb": "/data/type/mtb.v20261211.json",
+    "cyclo-cross": "/data/type/cyclo-cross.v20261211.json",
+    "speedway": "/data/type/speedway.v20261211.json",
+    "time-trial": "/data/type/time-trial.v20261211.json",
+    "hill-climb": "/data/type/hill-climb.v20261211.json"
   },
   "index": {
-    "facets": "/data/index/facets.v20261210.json"
+    "facets": "/data/index/facets.v20261211.json"
   },
   "homepage": {
-    "stats": "/data/homepage-stats.v20261210.json"
+    "stats": "/data/homepage-stats.v20261211.json"
   },
-  "new_events": "/data/new-events.v20261210.json"
+  "new_events": "/data/new-events.v20261211.json"
 }
