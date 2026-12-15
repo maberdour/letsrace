@@ -1,83 +1,5 @@
 [
   {
-    "id": "7da09925",
-    "name": "Cwmcarn Paragon Cyclo-Cross Coaching Sessions 2026 13",
-    "type": "Cyclo Cross",
-    "region": "Wales",
-    "venue": "Risca Leisure Centre, Newport",
-    "postcode": null,
-    "date": "2026-12-08",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/342261/cwmcarn-paragon-cyclo-cross-coaching-sessions-2026-13",
-    "source": "Google Sheet",
-    "last_updated": "2026-11-14T03:15:24.000Z"
-  },
-  {
-    "id": "3dcfdfc8",
-    "name": "Fenland Clarion Go-Ride Cross Races",
-    "type": "Cyclo Cross",
-    "region": "Eastern",
-    "venue": "Embankment Athletics Track, Cambs",
-    "postcode": null,
-    "date": "2026-12-11",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/339293/fenland-clarion-go-ride-cross-races",
-    "source": "Google Sheet",
-    "last_updated": "2026-07-31T01:15:24.000Z"
-  },
-  {
-    "id": "84684f09",
-    "name": "West Lothian Clarion Santa Cyclocross",
-    "type": "Cyclo Cross",
-    "region": "Scotland",
-    "venue": "Xcite Linlithgow Leisure Centre, Linlithgow",
-    "postcode": null,
-    "date": "2026-12-12",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/343470/west-lothian-clarion-santa-cyclocross",
-    "source": "Google Sheet",
-    "last_updated": "2026-12-02T03:15:27.000Z"
-  },
-  {
-    "id": "674e4a4e",
-    "name": "East Kent Cyclo Cross League Round 4 #LyddenHillCross",
-    "type": "Cyclo Cross",
-    "region": "London & South East",
-    "venue": "Lydden Hill, Canterbury",
-    "postcode": null,
-    "date": "2026-12-13",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/341794/east-kent-cyclo-cross-league-round-4-lyddenhillcross",
-    "source": "Google Sheet",
-    "last_updated": "2026-10-25T12:46:18.000Z"
-  },
-  {
-    "id": "b718509d",
-    "name": "SWCX 2026/27 Round 10",
-    "type": "Cyclo Cross",
-    "region": "South West",
-    "venue": "Perranporth Airfield, Cornwall",
-    "postcode": null,
-    "date": "2026-12-13",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/338428/swcx-202627-round-10",
-    "source": "Google Sheet",
-    "last_updated": "2026-09-04T08:44:09.000Z"
-  },
-  {
-    "id": "0ab00b5c",
-    "name": "West Suffolk Cross - Eastern League 2026/27 Rd 10",
-    "type": "Cyclo Cross",
-    "region": "Eastern",
-    "venue": "West Stow Country Park, West Stow",
-    "postcode": null,
-    "date": "2026-12-13",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/340380/west-suffolk-cross----eastern-league-202627-rd-10",
-    "source": "Google Sheet",
-    "last_updated": "2026-09-04T08:44:09.000Z"
-  },
-  {
     "id": "ac3e06e9",
     "name": "Cwmcarn Paragon Cyclo-Cross Coaching Sessions 2026 14",
     "type": "Cyclo Cross",
@@ -221,19 +143,6 @@
     "last_updated": "2026-07-30T01:15:25.000Z"
   },
   {
-    "id": "6fc58e1a",
-    "name": "HUPcc Scottish Cyclocross Series R6 - Linlithgow",
-    "type": "Cyclo Cross",
-    "region": "Scotland",
-    "venue": "Linlithgow Palace, West Lothian",
-    "postcode": null,
-    "date": "2027-01-03",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/338983/hupcc-scottish-cyclocross-series-r6---linlithgow",
-    "source": "Google Sheet",
-    "last_updated": "2026-08-20T01:15:25.000Z"
-  },
-  {
     "id": "171a4397",
     "name": "Leicester Cyclo-Cross League Round 7: promoted by SPRINT",
     "type": "Cyclo Cross",
@@ -297,6 +206,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/340802/lloyds-cyclo-cross-national-championships-2027",
     "source": "Google Sheet",
     "last_updated": "2026-10-10T01:15:27.000Z"
+  },
+  {
+    "id": "87d2d81b",
+    "name": "Fenland Clarion Go-Ride Cross Races",
+    "type": "Cyclo Cross",
+    "region": "Eastern",
+    "venue": "Embankment Athletics Track, Cambs",
+    "postcode": null,
+    "date": "2027-01-15",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343888/fenland-clarion-go-ride-cross-races",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-10T03:15:25.000Z"
   },
   {
     "id": "00f6907b",
@@ -468,6 +390,19 @@
     "last_updated": "2026-10-30T03:15:25.000Z"
   },
   {
+    "id": "12e12813",
+    "name": "HUPcc Scottish Cyclocross Series R6 - Linlithgow",
+    "type": "Cyclo Cross",
+    "region": "Scotland",
+    "venue": "Linlithgow Palace, West Lothian",
+    "postcode": null,
+    "date": "2027-02-07",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/338983/hupcc-scottish-cyclocross-series-r6---linlithgow",
+    "source": "Google Sheet",
+    "last_updated": "2026-08-20T01:15:25.000Z"
+  },
+  {
     "id": "b7b6c5d7",
     "name": "HUPcc Scottish Cyclocross Series Round 2: Camperdown Park",
     "type": "Cyclo Cross",
@@ -479,6 +414,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/336575/hupcc-scottish-cyclocross-series-round-2-camperdown-park",
     "source": "Google Sheet",
     "last_updated": "2026-08-20T01:15:25.000Z"
+  },
+  {
+    "id": "8d2399bb",
+    "name": "CDCX- South West Winter Series 2027",
+    "type": "Cyclo Cross",
+    "region": "Scotland",
+    "venue": "Carlingwark Park, Castle Douglas",
+    "postcode": null,
+    "date": "2027-02-21",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343698/cdcx--south-west-winter-series-2027",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-15T03:15:26.000Z"
   },
   {
     "id": "22f655d9",
