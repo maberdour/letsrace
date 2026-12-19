@@ -1,168 +1,12 @@
 [
   {
-    "id": "524197ce",
-    "name": "Geraint Thomas Velodrome - Keirin Night #1 (Cancelled)",
-    "type": "Track",
-    "region": "Wales",
-    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
-    "postcode": null,
-    "date": "2026-12-12",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/340697/geraint-thomas-velodrome---keirin-night-1",
-    "source": "Google Sheet",
-    "last_updated": "2026-09-08T11:45:53.000Z"
-  },
-  {
-    "id": "e12652dc",
-    "name": "Monsters of Track - Round 2",
-    "type": "Track",
-    "region": "Scotland",
-    "venue": "Sir Chris Hoy Velodrome - Glasgow, Scotland",
-    "postcode": null,
-    "date": "2026-12-12",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/334786/monsters-of-track---round-2",
-    "source": "Google Sheet",
-    "last_updated": "2026-05-12T01:15:24.000Z"
-  },
-  {
-    "id": "c3cb2f08",
-    "name": "British Cycling North of England Go-Ride Track Cluster",
-    "type": "Track",
-    "region": "North West",
-    "venue": "Manchester Velodrome, Lancashire",
-    "postcode": null,
-    "date": "2026-12-13",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/329514/british-cycling-north-of-england-go-ride-track-cluster",
-    "source": "Google Sheet",
-    "last_updated": "2026-01-08T03:15:25.000Z"
-  },
-  {
-    "id": "529a2eee",
-    "name": "British Cycling Pathway Regional School of Racing - Track Sprint #2 North",
-    "type": "Track",
-    "region": "Scotland",
-    "venue": "Sir Chris Hoy Velodrome - Glasgow, Scotland",
-    "postcode": null,
-    "date": "2026-12-13",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/343105/british-cycling-pathway-regional-school-of-racing---track-sprint-2-north",
-    "source": "Google Sheet",
-    "last_updated": "2026-11-13T03:15:24.000Z"
-  },
-  {
-    "id": "cf49143d",
-    "name": "British Cycling Pathway South East / Eastern Track RSR#3 (Girls and Boys)",
-    "type": "Track",
-    "region": "London & South East",
-    "venue": "Lee Valley Velodrome, London",
-    "postcode": null,
-    "date": "2026-12-13",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/343514/british-cycling-pathway-south-east--eastern-track-rsr3-girls-and-boys",
-    "source": "Google Sheet",
-    "last_updated": "2026-11-28T03:15:27.000Z"
-  },
-  {
-    "id": "a9b0cc45",
-    "name": "British Cycling Talent Pathway Track RSR #2 South & Southwest (Boys & Girls)",
-    "type": "Track",
-    "region": "Wales",
-    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
-    "postcode": null,
-    "date": "2026-12-13",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/341037/british-cycling-talent-pathway-track-rsr-2-south--southwest-boys--girls",
-    "source": "Google Sheet",
-    "last_updated": "2026-09-18T01:15:25.000Z"
-  },
-  {
-    "id": "23a68b0e",
-    "name": "British Cycling Pathway Development Centre - Track Derby Arena #5",
-    "type": "Track",
-    "region": "East Midlands",
-    "venue": "Derby Arena, Derby",
-    "postcode": null,
-    "date": "2026-12-14",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/340776/british-cycling-pathway-development-centre---track-derby-arena-5",
-    "source": "Google Sheet",
-    "last_updated": "2026-09-04T08:44:09.000Z"
-  },
-  {
-    "id": "f8f73c11",
-    "name": "Monday Night Track League 2026 Round 27",
-    "type": "Track",
-    "region": "North West",
-    "venue": "National Cycling Centre, Manchester, Manchester",
-    "postcode": null,
-    "date": "2026-12-14",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/330879/monday-night-track-league-2026-round-27",
-    "source": "Google Sheet",
-    "last_updated": "2026-03-04T20:04:10.000Z"
-  },
-  {
-    "id": "0eca5db8",
-    "name": "Newport Omnium Race Night #10",
-    "type": "Track",
-    "region": "Wales",
-    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
-    "postcode": null,
-    "date": "2026-12-14",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/340323/newport-omnium-race-night-10",
-    "source": "Google Sheet",
-    "last_updated": "2026-09-08T11:45:53.000Z"
-  },
-  {
-    "id": "1206c767",
-    "name": "Beicio Cymru Pathway Development Centre - Road Circuit - Marsh Tracks #12",
-    "type": "Track",
-    "region": "Wales",
-    "venue": "Marsh Tracks Cycle Circuit - Rhyl, Wales",
-    "postcode": null,
-    "date": "2026-12-15",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/343109/beicio-cymru-pathway-development-centre---road-circuit---marsh-tracks-12",
-    "source": "Google Sheet",
-    "last_updated": "2026-11-13T03:15:24.000Z"
-  },
-  {
-    "id": "9e18e35d",
-    "name": "Beicio Cymru - Pathway Development Centre - Track Endurance - Newport",
-    "type": "Track",
-    "region": "Wales",
-    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
-    "postcode": null,
-    "date": "2026-12-17",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/341032/beicio-cymru---pathway-development-centre---track-endurance----newport",
-    "source": "Google Sheet",
-    "last_updated": "2026-09-12T01:15:25.000Z"
-  },
-  {
-    "id": "1db89718",
-    "name": "London Youth Track League 2026-7: Round 4",
-    "type": "Track",
-    "region": "London & South East",
-    "venue": "Lee Valley Velodrome, London",
-    "postcode": null,
-    "date": "2026-12-17",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/341015/london-youth-track-league-2026-7-round-4",
-    "source": "Google Sheet",
-    "last_updated": "2026-09-26T01:15:25.000Z"
-  },
-  {
-    "id": "0369875a",
+    "id": "d96bae0d",
     "name": "FHHV Christmas Classic",
     "type": "Track",
     "region": "London & South East",
     "venue": "Herne Hill Velodrome, London",
     "postcode": null,
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "start_time": "00:00",
     "url": "https://www.britishcycling.org.uk/events/details/343273/fhhv-christmas-classic",
     "source": "Google Sheet",
@@ -193,6 +37,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/340694/geraint-thomas-velodrome---sprint-night-2",
     "source": "Google Sheet",
     "last_updated": "2026-09-08T11:45:53.000Z"
+  },
+  {
+    "id": "32c7beab",
+    "name": "British Cycling North of England Go-Ride Track Cluster",
+    "type": "Track",
+    "region": "North West",
+    "venue": "Manchester Velodrome, Lancashire",
+    "postcode": null,
+    "date": "2027-01-03",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343614/british-cycling-north-of-england-go-ride-track-cluster",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-01T03:15:25.000Z"
   },
   {
     "id": "b098870c",
@@ -232,6 +89,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/343111/beicio-cymru-pathway-development-centre---road-circuit---marsh-tracks-13",
     "source": "Google Sheet",
     "last_updated": "2026-11-13T03:15:24.000Z"
+  },
+  {
+    "id": "93482eae",
+    "name": "Beicio Cymru - Pathway Development Centre - Track Endurance - Newport",
+    "type": "Track",
+    "region": "Wales",
+    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
+    "postcode": null,
+    "date": "2027-01-07",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343937/beicio-cymru---pathway-development-centre---track-endurance----newport",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-12T03:15:24.000Z"
   },
   {
     "id": "3976501d",
@@ -325,6 +195,19 @@
     "last_updated": "2026-11-13T03:15:24.000Z"
   },
   {
+    "id": "faf7478f",
+    "name": "Beicio Cymru - Pathway Development Centre - Track Endurance - Newport",
+    "type": "Track",
+    "region": "Wales",
+    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
+    "postcode": null,
+    "date": "2027-01-14",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343938/beicio-cymru---pathway-development-centre---track-endurance----newport",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-12T03:15:24.000Z"
+  },
+  {
     "id": "45b8e409",
     "name": "Icebreaker 2027 Youth Endurance Series Round 1",
     "type": "Track",
@@ -336,19 +219,6 @@
     "url": "https://www.britishcycling.org.uk/events/details/342072/icebreaker-2027-youth-endurance-series-round-1",
     "source": "Google Sheet",
     "last_updated": "2026-10-27T03:15:25.000Z"
-  },
-  {
-    "id": "35c68212",
-    "name": "British Cycling North of England Go-Ride Track Cluster",
-    "type": "Track",
-    "region": "North West",
-    "venue": "Manchester Velodrome, Lancashire",
-    "postcode": null,
-    "date": "2027-01-17",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/343614/british-cycling-north-of-england-go-ride-track-cluster",
-    "source": "Google Sheet",
-    "last_updated": "2026-12-01T03:15:25.000Z"
   },
   {
     "id": "3ee00fdb",
@@ -414,6 +284,32 @@
     "url": "https://www.britishcycling.org.uk/events/details/343113/beicio-cymru-pathway-development-centre---road-circuit---marsh-tracks-15",
     "source": "Google Sheet",
     "last_updated": "2026-11-13T03:15:24.000Z"
+  },
+  {
+    "id": "44aa2067",
+    "name": "Beicio Cymru - Pathway Development Centre - Track Endurance - Newport",
+    "type": "Track",
+    "region": "Wales",
+    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
+    "postcode": null,
+    "date": "2027-01-21",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343939/beicio-cymru---pathway-development-centre---track-endurance----newport",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-12T03:15:24.000Z"
+  },
+  {
+    "id": "0328dab1",
+    "name": "Derby Arena Youth Track League #1",
+    "type": "Track",
+    "region": "East Midlands",
+    "venue": "Derby Arena, Derby",
+    "postcode": null,
+    "date": "2027-01-21",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343728/derby-arena-youth-track-league-1",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-15T03:15:26.000Z"
   },
   {
     "id": "4244a7a5",
@@ -494,6 +390,19 @@
     "last_updated": "2026-11-27T03:15:27.000Z"
   },
   {
+    "id": "e87e8598",
+    "name": "Beicio Cymru - Pathway Development Centre - Track Endurance - Newport",
+    "type": "Track",
+    "region": "Wales",
+    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
+    "postcode": null,
+    "date": "2027-01-28",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343940/beicio-cymru---pathway-development-centre---track-endurance----newport",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-12T03:15:24.000Z"
+  },
+  {
     "id": "d6a154c3",
     "name": "British Cycling Pathway RSR Track - North and Midlands Boys and Girls #4",
     "type": "Track",
@@ -520,6 +429,19 @@
     "last_updated": "2026-08-11T01:15:25.000Z"
   },
   {
+    "id": "13ab40a0",
+    "name": "British Cycling Pathway Regional School of Racing - Track Sprint #3 North",
+    "type": "Track",
+    "region": "Scotland",
+    "venue": "Sir Chris Hoy Velodrome - Glasgow, Scotland",
+    "postcode": null,
+    "date": "2027-01-31",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343988/british-cycling-pathway-regional-school-of-racing---track-sprint-3-north",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-16T03:15:25.000Z"
+  },
+  {
     "id": "a9decb2b",
     "name": "WattShop Ohten Youth Olympic Omnium",
     "type": "Track",
@@ -544,6 +466,32 @@
     "url": "https://www.britishcycling.org.uk/events/details/342914/newport-omnium-race-night-15",
     "source": "Google Sheet",
     "last_updated": "2026-11-27T03:15:27.000Z"
+  },
+  {
+    "id": "991b9b01",
+    "name": "Beicio Cymru - Pathway Development Centre - Track Endurance - Newport",
+    "type": "Track",
+    "region": "Wales",
+    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
+    "postcode": null,
+    "date": "2027-02-04",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343941/beicio-cymru---pathway-development-centre---track-endurance----newport",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-12T03:15:24.000Z"
+  },
+  {
+    "id": "6873a118",
+    "name": "Derby Arena Youth Track League #2",
+    "type": "Track",
+    "region": "East Midlands",
+    "venue": "Derby Arena, Derby",
+    "postcode": null,
+    "date": "2027-02-04",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343729/derby-arena-youth-track-league-2",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-15T03:15:26.000Z"
   },
   {
     "id": "157d8626",
@@ -583,6 +531,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/334788/monsters-of-track---round-4",
     "source": "Google Sheet",
     "last_updated": "2026-05-12T01:15:24.000Z"
+  },
+  {
+    "id": "107b143c",
+    "name": "British Cycling Pathway Regional School of Racing - Track Sprint #3 South",
+    "type": "Track",
+    "region": "Wales",
+    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
+    "postcode": null,
+    "date": "2027-02-07",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343989/british-cycling-pathway-regional-school-of-racing---track-sprint-3-south",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-15T03:15:26.000Z"
   },
   {
     "id": "4d6f280d",
@@ -676,6 +637,19 @@
     "last_updated": "2026-11-27T03:15:27.000Z"
   },
   {
+    "id": "9e27c8b3",
+    "name": "Beicio Cymru - Pathway Development Centre - Track Endurance - Newport",
+    "type": "Track",
+    "region": "Wales",
+    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
+    "postcode": null,
+    "date": "2027-02-18",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343942/beicio-cymru---pathway-development-centre---track-endurance----newport",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-12T03:15:24.000Z"
+  },
+  {
     "id": "dd31b2dd",
     "name": "British Cycling Pathway Development Centre Para-cycling Track - Derby #10",
     "type": "Track",
@@ -739,6 +713,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/342917/newport-omnium-race-night-18",
     "source": "Google Sheet",
     "last_updated": "2026-11-27T03:15:27.000Z"
+  },
+  {
+    "id": "b18b6a28",
+    "name": "Beicio Cymru - Pathway Development Centre - Track Endurance - Newport",
+    "type": "Track",
+    "region": "Wales",
+    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
+    "postcode": null,
+    "date": "2027-02-25",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343943/beicio-cymru---pathway-development-centre---track-endurance----newport",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-12T03:15:24.000Z"
   },
   {
     "id": "1267a1d0",
@@ -832,6 +819,32 @@
     "last_updated": "2026-11-27T03:15:27.000Z"
   },
   {
+    "id": "d5d50a7c",
+    "name": "Beicio Cymru - Pathway Development Centre - Track Endurance - Newport",
+    "type": "Track",
+    "region": "Wales",
+    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
+    "postcode": null,
+    "date": "2027-03-04",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343944/beicio-cymru---pathway-development-centre---track-endurance----newport",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-12T03:15:24.000Z"
+  },
+  {
+    "id": "a34ae7e1",
+    "name": "Derby Arena Youth Track League #3",
+    "type": "Track",
+    "region": "East Midlands",
+    "venue": "Derby Arena, Derby",
+    "postcode": null,
+    "date": "2027-03-04",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343730/derby-arena-youth-track-league-3",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-15T03:15:26.000Z"
+  },
+  {
     "id": "79ede36f",
     "name": "British Cycling Pathway Development Centre - Track Derby Arena #10",
     "type": "Track",
@@ -856,6 +869,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/342919/newport-omnium-race-night-20",
     "source": "Google Sheet",
     "last_updated": "2026-11-27T03:15:27.000Z"
+  },
+  {
+    "id": "99e656a6",
+    "name": "Beicio Cymru - Pathway Development Centre - Track Endurance - Newport",
+    "type": "Track",
+    "region": "Wales",
+    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
+    "postcode": null,
+    "date": "2027-03-11",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343945/beicio-cymru---pathway-development-centre---track-endurance----newport",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-12T03:15:24.000Z"
   },
   {
     "id": "4ff4535b",
@@ -897,6 +923,32 @@
     "last_updated": "2026-10-27T03:15:25.000Z"
   },
   {
+    "id": "cfe276f0",
+    "name": "Beicio Cymru - Pathway Development Centre - Track Endurance - Newport",
+    "type": "Track",
+    "region": "Wales",
+    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
+    "postcode": null,
+    "date": "2027-03-18",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343946/beicio-cymru---pathway-development-centre---track-endurance----newport",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-12T03:15:24.000Z"
+  },
+  {
+    "id": "805dc684",
+    "name": "Derby Arena Youth Track League #4",
+    "type": "Track",
+    "region": "East Midlands",
+    "venue": "Derby Arena, Derby",
+    "postcode": null,
+    "date": "2027-03-25",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343731/derby-arena-youth-track-league-4",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-15T03:15:26.000Z"
+  },
+  {
     "id": "deea29cd",
     "name": "Geraint Thomas Velodrome - Sprint Night #7",
     "type": "Track",
@@ -910,6 +962,45 @@
     "last_updated": "2026-11-27T03:15:27.000Z"
   },
   {
+    "id": "d6644f53",
+    "name": "Beicio Cymru - Pathway Development Centre - Track Endurance - Newport",
+    "type": "Track",
+    "region": "Wales",
+    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
+    "postcode": null,
+    "date": "2027-04-01",
+    "start_time": "23:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343947/beicio-cymru---pathway-development-centre---track-endurance----newport",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-12T03:15:24.000Z"
+  },
+  {
+    "id": "2cbbe9d3",
+    "name": "Beicio Cymru - Pathway Development Centre - Track Endurance - Newport",
+    "type": "Track",
+    "region": "Wales",
+    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
+    "postcode": null,
+    "date": "2027-04-08",
+    "start_time": "23:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343948/beicio-cymru---pathway-development-centre---track-endurance----newport",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-12T03:15:24.000Z"
+  },
+  {
+    "id": "32070e82",
+    "name": "Beicio Cymru - Pathway Development Centre - Track Endurance - Newport",
+    "type": "Track",
+    "region": "Wales",
+    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
+    "postcode": null,
+    "date": "2027-04-15",
+    "start_time": "23:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343949/beicio-cymru---pathway-development-centre---track-endurance----newport",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-12T03:15:24.000Z"
+  },
+  {
     "id": "47e59625",
     "name": "Team Pursuit Open Event 2027",
     "type": "Track",
@@ -921,5 +1012,18 @@
     "url": "https://www.britishcycling.org.uk/events/details/341183/team-pursuit-open-event-2027",
     "source": "Google Sheet",
     "last_updated": "2026-10-10T01:15:27.000Z"
+  },
+  {
+    "id": "5987073f",
+    "name": "Beicio Cymru - Pathway Development Centre - Track Endurance - Newport",
+    "type": "Track",
+    "region": "Wales",
+    "venue": "Geraint Thomas National Velodrome of Wales, Wales",
+    "postcode": null,
+    "date": "2027-04-22",
+    "start_time": "23:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343950/beicio-cymru---pathway-development-centre---track-endurance----newport",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-12T03:15:24.000Z"
   }
 ]
