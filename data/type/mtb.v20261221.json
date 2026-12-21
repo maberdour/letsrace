@@ -1,31 +1,5 @@
 [
   {
-    "id": "3ad12912",
-    "name": "321 Racing- Christmas Special",
-    "type": "MTB",
-    "region": "South West",
-    "venue": "Bike Park Kernow, Cornwall",
-    "postcode": null,
-    "date": "2026-12-13",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/331421/321-racing--christmas-special",
-    "source": "Google Sheet",
-    "last_updated": "2026-01-29T03:15:26.000Z"
-  },
-  {
-    "id": "179f7b85",
-    "name": "Beicio Cymru Pathway Development Centres - XCO MTB - FoD",
-    "type": "MTB",
-    "region": "South",
-    "venue": "Forest of Dean Cycle Centre, Cannop, Coleford",
-    "postcode": null,
-    "date": "2026-12-20",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/342423/beicio-cymru-pathway-development-centres---xco-mtb---fod",
-    "source": "Google Sheet",
-    "last_updated": "2026-10-29T03:15:24.000Z"
-  },
-  {
     "id": "838db60c",
     "name": "B-BUDDIES Race League 2026/2027 R5",
     "type": "MTB",
@@ -37,6 +11,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/340411/b-buddies-race-league-20262027-r5",
     "source": "Google Sheet",
     "last_updated": "2026-08-28T01:15:24.000Z"
+  },
+  {
+    "id": "c4af8fc0",
+    "name": "Delamere Forest MTB Club Youth Session - Jan 2027",
+    "type": "MTB",
+    "region": "North West",
+    "venue": "Delamere Forest, Cheshire",
+    "postcode": null,
+    "date": "2027-01-10",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343866/delamere-forest-mtb-club-youth-session---jan-2027",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-19T03:15:24.000Z"
   },
   {
     "id": "c507cedc",
@@ -297,6 +284,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/342185/crickley-flyers-go-ride-race-series-round-1",
     "source": "Google Sheet",
     "last_updated": "2026-11-14T03:15:24.000Z"
+  },
+  {
+    "id": "268c29f7",
+    "name": "Scottish 2027 MTB Cross Country Series: Round 1 Pitmedden, Tayside",
+    "type": "MTB",
+    "region": "Scotland",
+    "venue": "Pitmedden forest, Auchtermuchty",
+    "postcode": null,
+    "date": "2027-03-21",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/344027/scottish-2027-mtb-cross-country-series-round-1-pitmedden-tayside",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-19T03:15:24.000Z"
   },
   {
     "id": "17520398",

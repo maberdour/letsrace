@@ -1,57 +1,5 @@
 [
   {
-    "id": "cee03cef",
-    "name": "British Cycling Pathway Development Centre Circuit - Palmer Park #11",
-    "type": "Road",
-    "region": "Central",
-    "venue": "Palmer Park Sports Stadium, Berkshire",
-    "postcode": null,
-    "date": "2026-12-14",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/342771/british-cycling-pathway-development-centre-circuit---palmer-park-11",
-    "source": "Google Sheet",
-    "last_updated": "2026-11-04T03:15:37.000Z"
-  },
-  {
-    "id": "89239e8e",
-    "name": "British Cycling Pathway Development Centre Circuit - York #12",
-    "type": "Road",
-    "region": "Yorkshire & Humber",
-    "venue": "York Sport Cycle Circuit, North Yorkshire",
-    "postcode": null,
-    "date": "2026-12-17",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/343675/british-cycling-pathway-development-centre--circuit---york-12",
-    "source": "Google Sheet",
-    "last_updated": "2026-12-03T03:15:25.000Z"
-  },
-  {
-    "id": "e1f2c771",
-    "name": "CCA Carlisle Winter Club Cluster of Coaching (Circuit ) #12",
-    "type": "Road",
-    "region": "North West",
-    "venue": "Carlisle Cycle Circuit, Carlisle",
-    "postcode": null,
-    "date": "2026-12-17",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/340813/cca-carlisle-winter-club-cluster-of-coaching-circuit--12",
-    "source": "Google Sheet",
-    "last_updated": "2026-09-29T07:08:00.000Z"
-  },
-  {
-    "id": "9ae9fff1",
-    "name": "Burlish Bike Park Santa Jam 2027!",
-    "type": "Road",
-    "region": "West Midlands",
-    "venue": "Burlish Bike Park, Worcestershire",
-    "postcode": null,
-    "date": "2026-12-20",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/343422/burlish-bike-park-santa-jam-2027",
-    "source": "Google Sheet",
-    "last_updated": "2026-12-02T03:15:27.000Z"
-  },
-  {
     "id": "f73180ab",
     "name": "British Cycling Pathway Development Centre Circuit - Palmer Park #12",
     "type": "Road",
@@ -76,6 +24,32 @@
     "url": "https://www.britishcycling.org.uk/events/details/343408/holiday-off-road-challenge",
     "source": "Google Sheet",
     "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
+    "id": "d40ad233",
+    "name": "Mossley CRT Limitless",
+    "type": "Road",
+    "region": "North West",
+    "venue": "Tameside Cycle Circuit, Lancashire",
+    "postcode": null,
+    "date": "2027-01-02",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343889/mossley-crt-limitless-",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-19T03:15:24.000Z"
+  },
+  {
+    "id": "c446505f",
+    "name": "British Cycling Pathway Development Centre Circuit - Palmer Park #13",
+    "type": "Road",
+    "region": "Central",
+    "venue": "Palmer Park Sports Stadium, Berkshire",
+    "postcode": null,
+    "date": "2027-01-04",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/344004/british-cycling-pathway-development-centre-circuit---palmer-park-13",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-18T03:15:25.000Z"
   },
   {
     "id": "cf806e17",
@@ -273,6 +247,32 @@
     "last_updated": "2026-12-01T03:15:25.000Z"
   },
   {
+    "id": "d162be2b",
+    "name": "Hillingdon Slipstreamers Spring Series",
+    "type": "Road",
+    "region": "Central",
+    "venue": "Hillingdon Cycle Circuit, Middlesex",
+    "postcode": null,
+    "date": "2027-02-06",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343817/hillingdon-slipstreamers-spring-series",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-20T03:15:24.000Z"
+  },
+  {
+    "id": "290bdd8e",
+    "name": "Mossley CRT Limitless",
+    "type": "Road",
+    "region": "North West",
+    "venue": "Tameside Cycle Circuit, Lancashire",
+    "postcode": null,
+    "date": "2027-02-06",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343890/mossley-crt-limitless-",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-19T03:15:24.000Z"
+  },
+  {
     "id": "90762178",
     "name": "South East Club Cluster (Circuit) #6 - Preston Park, Brighton",
     "type": "Road",
@@ -312,6 +312,19 @@
     "last_updated": "2026-12-02T03:15:27.000Z"
   },
   {
+    "id": "f4fcb4bc",
+    "name": "Hillingdon Slipstreamers Spring Series",
+    "type": "Road",
+    "region": "Central",
+    "venue": "Hillingdon Cycle Circuit, Middlesex",
+    "postcode": null,
+    "date": "2027-02-13",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343820/hillingdon-slipstreamers-spring-series",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-20T03:15:24.000Z"
+  },
+  {
     "id": "5cbcea2b",
     "name": "Odd Down Winter Series 2027 Round 2",
     "type": "Road",
@@ -338,6 +351,19 @@
     "last_updated": "2026-12-02T03:15:27.000Z"
   },
   {
+    "id": "b1ed55d3",
+    "name": "Towy Riders Mini Omnium Round 1",
+    "type": "Road",
+    "region": "Wales",
+    "venue": "Carmarthen Velodrome, Carmarthen",
+    "postcode": null,
+    "date": "2027-02-19",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343951/towy-riders-mini-omnium-round-1",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-19T03:15:24.000Z"
+  },
+  {
     "id": "c6bf4876",
     "name": "Chilly City Crits 2027 #3",
     "type": "Road",
@@ -349,6 +375,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/343461/chilly-city-crits-2027-3",
     "source": "Google Sheet",
     "last_updated": "2026-12-01T03:15:25.000Z"
+  },
+  {
+    "id": "89030ad6",
+    "name": "Hillingdon Slipstreamers Spring Series",
+    "type": "Road",
+    "region": "Central",
+    "venue": "Hillingdon Cycle Circuit, Middlesex",
+    "postcode": null,
+    "date": "2027-02-20",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343821/hillingdon-slipstreamers-spring-series",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-20T03:15:24.000Z"
   },
   {
     "id": "19154835",
@@ -377,6 +416,19 @@
     "last_updated": "2026-12-02T03:15:27.000Z"
   },
   {
+    "id": "114fe336",
+    "name": "Hillingdon Slipstreamers Spring Series",
+    "type": "Road",
+    "region": "Central",
+    "venue": "Hillingdon Cycle Circuit, Middlesex",
+    "postcode": null,
+    "date": "2027-02-27",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343822/hillingdon-slipstreamers-spring-series",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-20T03:15:24.000Z"
+  },
+  {
     "id": "3ff2e69a",
     "name": "Odd Down Winter Series 2027 Round 3",
     "type": "Road",
@@ -403,6 +455,19 @@
     "last_updated": "2026-12-02T03:15:27.000Z"
   },
   {
+    "id": "910185dd",
+    "name": "Hillingdon Slipstreamers Spring Series",
+    "type": "Road",
+    "region": "Central",
+    "venue": "Hillingdon Cycle Circuit, Middlesex",
+    "postcode": null,
+    "date": "2027-03-06",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343823/hillingdon-slipstreamers-spring-series",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-20T03:15:24.000Z"
+  },
+  {
     "id": "2353576f",
     "name": "CCA Carlisle Winter Club Cluster of Coaching (Circuit ) #21",
     "type": "Road",
@@ -414,6 +479,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/343431/cca-carlisle-winter-club-cluster-of-coaching-circuit--21",
     "source": "Google Sheet",
     "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
+    "id": "cd048e84",
+    "name": "Towy Riders Mini Omnium Round 2",
+    "type": "Road",
+    "region": "Wales",
+    "venue": "Carmarthen Velodrome, Carmarthen",
+    "postcode": null,
+    "date": "2027-03-12",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343955/towy-riders-mini-omnium-round-2",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-19T03:15:24.000Z"
   },
   {
     "id": "7a55ece1",
@@ -429,17 +507,30 @@
     "last_updated": "2026-12-01T03:15:25.000Z"
   },
   {
-    "id": "1bca9470",
-    "name": "Lawford Youth Series at Curborough 27 #1",
+    "id": "bf38080e",
+    "name": "Lawford Youth Series sponsored by PRESTEC UK #1",
     "type": "Road",
     "region": "West Midlands",
     "venue": "Curborough Sprint Course, Lichfield",
     "postcode": null,
     "date": "2027-03-13",
     "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/341437/lawford-youth-series-at-curborough-27-1",
+    "url": "https://www.britishcycling.org.uk/events/details/341437/lawford-youth-series-sponsored-by-prestec-uk-1",
     "source": "Google Sheet",
     "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
+    "id": "8e275b08",
+    "name": "B-BUDDIES Crit Series",
+    "type": "Road",
+    "region": "East Midlands",
+    "venue": "Leicester Cycle Circuit, Leicestershire",
+    "postcode": null,
+    "date": "2027-03-14",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/344080/b-buddies-crit-series-",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-19T03:15:24.000Z"
   },
   {
     "id": "9d22e2b5",
@@ -453,5 +544,44 @@
     "url": "https://www.britishcycling.org.uk/events/details/343432/cca-carlisle-winter-club-cluster-of-coaching-circuit--22",
     "source": "Google Sheet",
     "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
+    "id": "bca6c367",
+    "name": "Castle Combe Good Friday Easter Classic 2027",
+    "type": "Road",
+    "region": "South",
+    "venue": "Castle Combe Race Circuit, Wiltshire",
+    "postcode": null,
+    "date": "2027-03-26",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343732/castle-combe-good-friday-easter-classic-2027",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-18T03:15:25.000Z"
+  },
+  {
+    "id": "01db7231",
+    "name": "2027 Youth Tour of Scotland",
+    "type": "Road",
+    "region": "Scotland",
+    "venue": "Forteviot Village Hall, Perth",
+    "postcode": null,
+    "date": "2027-04-09",
+    "start_time": "23:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343927/2027-youth-tour-of-scotland",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-16T03:15:25.000Z"
+  },
+  {
+    "id": "3bc0244f",
+    "name": "Towy Riders Mini Omnium Round 3",
+    "type": "Road",
+    "region": "Wales",
+    "venue": "Carmarthen Velodrome, Carmarthen",
+    "postcode": null,
+    "date": "2027-04-09",
+    "start_time": "23:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343956/towy-riders-mini-omnium-round-3",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-19T03:15:24.000Z"
   }
 ]
