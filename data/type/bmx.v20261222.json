@@ -1,57 +1,5 @@
 [
   {
-    "id": "09742c61",
-    "name": "British Cycling Pathway Development Centre BMX - South Zone 1 26-27 INDOOR #3",
-    "type": "BMX",
-    "region": "North West",
-    "venue": "National Cycling Centre - Indoor BMX Track, Manchester",
-    "postcode": null,
-    "date": "2026-12-19",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/341482/british-cycling-pathway-development-centre-bmx---south-zone-1-26-27-indoor-3",
-    "source": "Google Sheet",
-    "last_updated": "2026-09-30T01:15:24.000Z"
-  },
-  {
-    "id": "f80c42b4",
-    "name": "Telford Flyers Christmas 2026",
-    "type": "BMX",
-    "region": "West Midlands",
-    "venue": "Telford Flyers BMX Club., Telford",
-    "postcode": null,
-    "date": "2026-12-19",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/343886/telford-flyers-christmas-2026",
-    "source": "Google Sheet",
-    "last_updated": "2026-12-10T03:15:25.000Z"
-  },
-  {
-    "id": "af01439c",
-    "name": "British Cycling Pathway Development Centre BMX XC - East Anglia Group 2 #30",
-    "type": "BMX",
-    "region": "Eastern",
-    "venue": "The New Cangle Community Primary School, Haverhill",
-    "postcode": null,
-    "date": "2026-12-20",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/343464/british-cycling-pathway-development-centre-bmx-xc---east-anglia-group-2-30",
-    "source": "Google Sheet",
-    "last_updated": "2026-11-26T03:15:25.000Z"
-  },
-  {
-    "id": "709d6bc1",
-    "name": "Nottingham BMX Winter Series 2026/27 - Round 3",
-    "type": "BMX",
-    "region": "East Midlands",
-    "venue": "Nottingham Outlaws BMX Track, Nottingham",
-    "postcode": null,
-    "date": "2026-12-20",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/342454/nottingham-bmx-winter-series-202627---round-3",
-    "source": "Google Sheet",
-    "last_updated": "2026-10-29T03:15:24.000Z"
-  },
-  {
     "id": "35b97e3b",
     "name": "British Cycling Pathway Development Centre BMX/SX - North #26 National Cycling Centre",
     "type": "BMX",
@@ -115,6 +63,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/342325/milton-keynes-bmx-racing-club-winter-series-2627-round-3",
     "source": "Google Sheet",
     "last_updated": "2026-10-23T01:15:26.000Z"
+  },
+  {
+    "id": "3172575c",
+    "name": "Peterborough winter series RD2",
+    "type": "BMX",
+    "region": "Eastern",
+    "venue": "Peterborough BMX Track, PETERBOROUGH",
+    "postcode": null,
+    "date": "2027-01-03",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/344025/peterborough-winter-series-rd2",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-16T03:15:25.000Z"
   },
   {
     "id": "ef253c6f",
@@ -221,6 +182,19 @@
     "last_updated": "2026-12-10T03:15:25.000Z"
   },
   {
+    "id": "801bc0e0",
+    "name": "The London BMX Winter Series 2026-2027 Round 4",
+    "type": "BMX",
+    "region": "London & South East",
+    "venue": "Hayes Hawks BMX Track, Middlesex",
+    "postcode": null,
+    "date": "2027-01-17",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/344083/the-london-bmx-winter-series-2026-2027-round-4",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-17T03:15:24.000Z"
+  },
+  {
     "id": "222b9280",
     "name": "British Cycling Pathway Development Centre BMX - South Zone 1 26-27 FF #6",
     "type": "BMX",
@@ -286,6 +260,19 @@
     "last_updated": "2026-10-20T01:15:24.000Z"
   },
   {
+    "id": "239a7cb0",
+    "name": "South West BMX Cluster Session 9-12 Boys & Girls #3",
+    "type": "BMX",
+    "region": "Wales",
+    "venue": "Cardiff BMX Club, Wales",
+    "postcode": null,
+    "date": "2027-01-24",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343906/south-west-bmx-cluster-session-9-12-boys--girls-3",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-19T03:15:24.000Z"
+  },
+  {
     "id": "84aa34f0",
     "name": "Braintree BMX RD 5 Winter Series",
     "type": "BMX",
@@ -323,6 +310,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/342250/deep-south-2026-27-round-5",
     "source": "Google Sheet",
     "last_updated": "2026-10-20T01:15:24.000Z"
+  },
+  {
+    "id": "b09e1b29",
+    "name": "Peterborough winter series RD3",
+    "type": "BMX",
+    "region": "Eastern",
+    "venue": "Peterborough BMX Track, PETERBOROUGH",
+    "postcode": null,
+    "date": "2027-02-07",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/344026/peterborough-winter-series-rd3",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-16T03:15:25.000Z"
   },
   {
     "id": "952443e2",
