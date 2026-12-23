@@ -2,19 +2,19 @@
   "disciplines": {
     "road": {
       "name": "Road",
-      "count": 34
+      "count": 46
     },
     "track": {
       "name": "Track",
-      "count": 82
+      "count": 78
     },
     "bmx": {
       "name": "BMX",
-      "count": 37
+      "count": 36
     },
     "mtb": {
       "name": "MTB",
-      "count": 34
+      "count": 35
     },
     "cyclo-cross": {
       "name": "Cyclo Cross",
@@ -33,6 +33,6 @@
       "count": 0
     }
   },
-  "last_build": "2026-12-15T04:09:13.637Z",
-  "total_events": 221
+  "last_build": "2026-12-23T04:09:13.942Z",
+  "total_events": 229
 }
