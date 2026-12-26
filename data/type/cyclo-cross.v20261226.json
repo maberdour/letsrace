@@ -1,18 +1,5 @@
 [
   {
-    "id": "8ed72f42",
-    "name": "Lloyds Cyclo-cross National Trophy Series 2026/27 Round 4",
-    "type": "Cyclo Cross",
-    "region": "West Midlands",
-    "venue": "Shrewsbury Sports Village, Shropshire",
-    "postcode": null,
-    "date": "2026-12-19",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/340801/lloyds-cyclo-cross-national-trophy-series-202627-round-4",
-    "source": "Google Sheet",
-    "last_updated": "2026-09-06T01:15:25.000Z"
-  },
-  {
     "id": "9dac4a90",
     "name": "Kenilworth Common Boxing Day Cross 2026",
     "type": "Cyclo Cross",
