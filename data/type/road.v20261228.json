@@ -1,31 +1,5 @@
 [
   {
-    "id": "d3b80c50",
-    "name": "Burlish Bike Park Santa Jam 2026!",
-    "type": "Road",
-    "region": "West Midlands",
-    "venue": "Burlish Bike Park, Worcestershire",
-    "postcode": null,
-    "date": "2026-12-20",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/343422/burlish-bike-park-santa-jam-2026",
-    "source": "Google Sheet",
-    "last_updated": "2026-12-02T03:15:27.000Z"
-  },
-  {
-    "id": "f73180ab",
-    "name": "British Cycling Pathway Development Centre Circuit - Palmer Park #12",
-    "type": "Road",
-    "region": "Central",
-    "venue": "Palmer Park Sports Stadium, Berkshire",
-    "postcode": null,
-    "date": "2026-12-21",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/342772/british-cycling-pathway-development-centre-circuit---palmer-park-12",
-    "source": "Google Sheet",
-    "last_updated": "2026-11-04T03:15:37.000Z"
-  },
-  {
     "id": "c38571e0",
     "name": "Holiday Off Road Challenge",
     "type": "Road",
@@ -260,6 +234,19 @@
     "last_updated": "2026-12-01T03:15:25.000Z"
   },
   {
+    "id": "d162be2b",
+    "name": "Hillingdon Slipstreamers Spring Series",
+    "type": "Road",
+    "region": "Central",
+    "venue": "Hillingdon Cycle Circuit, Middlesex",
+    "postcode": null,
+    "date": "2027-02-06",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343817/hillingdon-slipstreamers-spring-series",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-20T03:15:24.000Z"
+  },
+  {
     "id": "290bdd8e",
     "name": "Mossley CRT Limitless",
     "type": "Road",
@@ -310,6 +297,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/343427/cca-carlisle-winter-club-cluster-of-coaching-circuit--17",
     "source": "Google Sheet",
     "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
+    "id": "f4fcb4bc",
+    "name": "Hillingdon Slipstreamers Spring Series",
+    "type": "Road",
+    "region": "Central",
+    "venue": "Hillingdon Cycle Circuit, Middlesex",
+    "postcode": null,
+    "date": "2027-02-13",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343820/hillingdon-slipstreamers-spring-series",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-20T03:15:24.000Z"
   },
   {
     "id": "5cbcea2b",
@@ -364,6 +364,19 @@
     "last_updated": "2026-12-01T03:15:25.000Z"
   },
   {
+    "id": "89030ad6",
+    "name": "Hillingdon Slipstreamers Spring Series",
+    "type": "Road",
+    "region": "Central",
+    "venue": "Hillingdon Cycle Circuit, Middlesex",
+    "postcode": null,
+    "date": "2027-02-20",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343821/hillingdon-slipstreamers-spring-series",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-20T03:15:24.000Z"
+  },
+  {
     "id": "19154835",
     "name": "South East Club Cluster (Circuit) #7 - Preston Park, Brighton",
     "type": "Road",
@@ -377,6 +390,19 @@
     "last_updated": "2026-09-29T07:08:00.000Z"
   },
   {
+    "id": "ac9c37cd",
+    "name": "University of Exeter Early Season Crits",
+    "type": "Road",
+    "region": "South West",
+    "venue": "Westpoint Arena, Exeter",
+    "postcode": null,
+    "date": "2027-02-20",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/342999/university-of-exeter-early-season-crits",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-24T03:15:24.000Z"
+  },
+  {
     "id": "46145795",
     "name": "CCA Carlisle Winter Club Cluster of Coaching (Circuit ) #19",
     "type": "Road",
@@ -388,6 +414,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/343429/cca-carlisle-winter-club-cluster-of-coaching-circuit--19",
     "source": "Google Sheet",
     "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
+    "id": "114fe336",
+    "name": "Hillingdon Slipstreamers Spring Series",
+    "type": "Road",
+    "region": "Central",
+    "venue": "Hillingdon Cycle Circuit, Middlesex",
+    "postcode": null,
+    "date": "2027-02-27",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343822/hillingdon-slipstreamers-spring-series",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-20T03:15:24.000Z"
   },
   {
     "id": "3ff2e69a",
@@ -414,6 +453,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/343430/cca-carlisle-winter-club-cluster-of-coaching-circuit--20",
     "source": "Google Sheet",
     "last_updated": "2026-12-02T03:15:27.000Z"
+  },
+  {
+    "id": "910185dd",
+    "name": "Hillingdon Slipstreamers Spring Series",
+    "type": "Road",
+    "region": "Central",
+    "venue": "Hillingdon Cycle Circuit, Middlesex",
+    "postcode": null,
+    "date": "2027-03-06",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343823/hillingdon-slipstreamers-spring-series",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-20T03:15:24.000Z"
   },
   {
     "id": "2353576f",
@@ -468,6 +520,19 @@
     "last_updated": "2026-12-02T03:15:27.000Z"
   },
   {
+    "id": "70e85fee",
+    "name": "OMEGA EARLY SEASON CIRCUITS",
+    "type": "Road",
+    "region": "South",
+    "venue": "Mountbatten Centre, Hampshire",
+    "postcode": null,
+    "date": "2027-03-13",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343336/omega-early-season-circuits",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-22T03:15:24.000Z"
+  },
+  {
     "id": "8e275b08",
     "name": "B-BUDDIES Crit Series",
     "type": "Road",
@@ -505,6 +570,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/343732/castle-combe-good-friday-easter-classic-2027",
     "source": "Google Sheet",
     "last_updated": "2026-12-18T03:15:25.000Z"
+  },
+  {
+    "id": "46c5b9b2",
+    "name": "PORTSMOUTH EVENING CIRCUITS",
+    "type": "Road",
+    "region": "South",
+    "venue": "Mountbatten Centre, Hampshire",
+    "postcode": null,
+    "date": "2027-03-31",
+    "start_time": "23:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343339/portsmouth-evening-circuits",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-22T03:15:24.000Z"
   },
   {
     "id": "01db7231",
