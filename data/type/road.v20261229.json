@@ -1,31 +1,5 @@
 [
   {
-    "id": "f73180ab",
-    "name": "British Cycling Pathway Development Centre Circuit - Palmer Park #12",
-    "type": "Road",
-    "region": "Central",
-    "venue": "Palmer Park Sports Stadium, Berkshire",
-    "postcode": null,
-    "date": "2026-12-21",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/342772/british-cycling-pathway-development-centre-circuit---palmer-park-12",
-    "source": "Google Sheet",
-    "last_updated": "2026-11-04T03:15:37.000Z"
-  },
-  {
-    "id": "c38571e0",
-    "name": "Holiday Off Road Challenge",
-    "type": "Road",
-    "region": "West Midlands",
-    "venue": "Ackers Adventure, Golden Hillock Rd, Small Heath, Birmingham",
-    "postcode": null,
-    "date": "2026-12-28",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/343408/holiday-off-road-challenge",
-    "source": "Google Sheet",
-    "last_updated": "2026-12-02T03:15:27.000Z"
-  },
-  {
     "id": "d40ad233",
     "name": "Mossley CRT Limitless",
     "type": "Road",
@@ -403,6 +377,19 @@
     "last_updated": "2026-09-29T07:08:00.000Z"
   },
   {
+    "id": "ac9c37cd",
+    "name": "University of Exeter Early Season Crits",
+    "type": "Road",
+    "region": "South West",
+    "venue": "Westpoint Arena, Exeter",
+    "postcode": null,
+    "date": "2027-02-20",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/342999/university-of-exeter-early-season-crits",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-24T03:15:24.000Z"
+  },
+  {
     "id": "46145795",
     "name": "CCA Carlisle Winter Club Cluster of Coaching (Circuit ) #19",
     "type": "Road",
@@ -520,6 +507,19 @@
     "last_updated": "2026-12-02T03:15:27.000Z"
   },
   {
+    "id": "70e85fee",
+    "name": "OMEGA EARLY SEASON CIRCUITS",
+    "type": "Road",
+    "region": "South",
+    "venue": "Mountbatten Centre, Hampshire",
+    "postcode": null,
+    "date": "2027-03-13",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343336/omega-early-season-circuits",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-22T03:15:24.000Z"
+  },
+  {
     "id": "8e275b08",
     "name": "B-BUDDIES Crit Series",
     "type": "Road",
@@ -557,6 +557,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/343732/castle-combe-good-friday-easter-classic-2027",
     "source": "Google Sheet",
     "last_updated": "2026-12-18T03:15:25.000Z"
+  },
+  {
+    "id": "46c5b9b2",
+    "name": "PORTSMOUTH EVENING CIRCUITS",
+    "type": "Road",
+    "region": "South",
+    "venue": "Mountbatten Centre, Hampshire",
+    "postcode": null,
+    "date": "2027-03-31",
+    "start_time": "23:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343339/portsmouth-evening-circuits",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-22T03:15:24.000Z"
   },
   {
     "id": "01db7231",
