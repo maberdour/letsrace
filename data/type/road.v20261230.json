@@ -1,18 +1,5 @@
 [
   {
-    "id": "c38571e0",
-    "name": "Holiday Off Road Challenge",
-    "type": "Road",
-    "region": "West Midlands",
-    "venue": "Ackers Adventure, Golden Hillock Rd, Small Heath, Birmingham",
-    "postcode": null,
-    "date": "2026-12-28",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/343408/holiday-off-road-challenge",
-    "source": "Google Sheet",
-    "last_updated": "2026-12-02T03:15:27.000Z"
-  },
-  {
     "id": "d40ad233",
     "name": "Mossley CRT Limitless",
     "type": "Road",
@@ -388,6 +375,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/341614/south-east-club-cluster-circuit-7---preston-park-brighton-",
     "source": "Google Sheet",
     "last_updated": "2026-09-29T07:08:00.000Z"
+  },
+  {
+    "id": "ac9c37cd",
+    "name": "University of Exeter Early Season Crits",
+    "type": "Road",
+    "region": "South West",
+    "venue": "Westpoint Arena, Exeter",
+    "postcode": null,
+    "date": "2027-02-20",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/342999/university-of-exeter-early-season-crits",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-24T03:15:24.000Z"
   },
   {
     "id": "46145795",

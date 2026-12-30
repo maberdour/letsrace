@@ -1,0 +1,85 @@
+{
+  "events": [
+    {
+      "id": "02411758",
+      "name": "PORTSMOUTH EASTER OPEN TRACK MEETING",
+      "type": "Track",
+      "region": "South",
+      "venue": "Mountbatten Centre, Hampshire",
+      "postcode": null,
+      "date": "2027-03-27",
+      "start_time": "00:00",
+      "url": "https://www.britishcycling.org.uk/events/details/343338/portsmouth-easter-open-track-meeting",
+      "source": "Google Sheet",
+      "last_updated": "2026-12-23T03:15:25.000Z"
+    },
+    {
+      "id": "ac9c37cd",
+      "name": "University of Exeter Early Season Crits",
+      "type": "Road",
+      "region": "South West",
+      "venue": "Westpoint Arena, Exeter",
+      "postcode": null,
+      "date": "2027-02-20",
+      "start_time": "00:00",
+      "url": "https://www.britishcycling.org.uk/events/details/342999/university-of-exeter-early-season-crits",
+      "source": "Google Sheet",
+      "last_updated": "2026-12-24T03:15:24.000Z"
+    },
+    {
+      "id": "f354b734",
+      "name": "Monday Night Track League 2027 Round 1",
+      "type": "Track",
+      "region": "North West",
+      "venue": "National Cycling Centre, Manchester, Manchester",
+      "postcode": null,
+      "date": "2027-01-11",
+      "start_time": "00:00",
+      "url": "https://www.britishcycling.org.uk/events/details/343953/monday-night-track-league-2027-round-1",
+      "source": "Google Sheet",
+      "last_updated": "2026-12-25T03:15:25.000Z"
+    },
+    {
+      "id": "8dcce294",
+      "name": "Monday Night Track League 2027 Round 2",
+      "type": "Track",
+      "region": "North West",
+      "venue": "National Cycling Centre, Manchester, Manchester",
+      "postcode": null,
+      "date": "2027-01-18",
+      "start_time": "00:00",
+      "url": "https://www.britishcycling.org.uk/events/details/344141/monday-night-track-league-2027-round-2-",
+      "source": "Google Sheet",
+      "last_updated": "2026-12-25T03:15:25.000Z"
+    },
+    {
+      "id": "ec66153d",
+      "name": "Monday Night Track League 2027 Round 3",
+      "type": "Track",
+      "region": "North West",
+      "venue": "National Cycling Centre, Manchester, Manchester",
+      "postcode": null,
+      "date": "2027-01-25",
+      "start_time": "00:00",
+      "url": "https://www.britishcycling.org.uk/events/details/344142/monday-night-track-league-2027-round-3",
+      "source": "Google Sheet",
+      "last_updated": "2026-12-25T03:15:25.000Z"
+    },
+    {
+      "id": "5a46ecee",
+      "name": "Monday Night Track League - Annual Affiliation 2027",
+      "type": "Track",
+      "region": "North West",
+      "venue": "National Cycling Centre, Manchester, Manchester",
+      "postcode": null,
+      "date": "2027-03-22",
+      "start_time": "00:00",
+      "url": "https://www.britishcycling.org.uk/events/details/344350/monday-night-track-league---annual-affiliation-2027",
+      "source": "Google Sheet",
+      "last_updated": "2026-12-25T03:15:25.000Z"
+    }
+  ],
+  "last_build": "2026-12-30T04:09:24.692Z",
+  "total_new_events": 6,
+  "cutoff_date": "2026-12-23"
+}
