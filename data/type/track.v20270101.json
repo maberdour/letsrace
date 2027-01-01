@@ -130,6 +130,19 @@
     "last_updated": "2026-09-04T08:44:09.000Z"
   },
   {
+    "id": "f354b734",
+    "name": "Monday Night Track League 2027 Round 1",
+    "type": "Track",
+    "region": "North West",
+    "venue": "National Cycling Centre, Manchester, Manchester",
+    "postcode": null,
+    "date": "2027-01-11",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/343953/monday-night-track-league-2027-round-1",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-25T03:15:25.000Z"
+  },
+  {
     "id": "6194ba09",
     "name": "Newport Omnium Race Night #12",
     "type": "Track",
@@ -232,6 +245,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/342074/icebreaker-2027-youth-sprint-series-round-1",
     "source": "Google Sheet",
     "last_updated": "2026-10-27T03:15:25.000Z"
+  },
+  {
+    "id": "8dcce294",
+    "name": "Monday Night Track League 2027 Round 2",
+    "type": "Track",
+    "region": "North West",
+    "venue": "National Cycling Centre, Manchester, Manchester",
+    "postcode": null,
+    "date": "2027-01-18",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/344141/monday-night-track-league-2027-round-2-",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-25T03:15:25.000Z"
   },
   {
     "id": "21e09c47",
@@ -349,6 +375,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/340778/british-cycling-pathway-development-centre---track-derby-arena-7",
     "source": "Google Sheet",
     "last_updated": "2026-09-04T08:44:09.000Z"
+  },
+  {
+    "id": "ec66153d",
+    "name": "Monday Night Track League 2027 Round 3",
+    "type": "Track",
+    "region": "North West",
+    "venue": "National Cycling Centre, Manchester, Manchester",
+    "postcode": null,
+    "date": "2027-01-25",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/344142/monday-night-track-league-2027-round-3",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-25T03:15:25.000Z"
   },
   {
     "id": "3abe2342",
@@ -908,6 +947,19 @@
     "url": "https://www.britishcycling.org.uk/events/details/343946/beicio-cymru---pathway-development-centre---track-endurance----newport",
     "source": "Google Sheet",
     "last_updated": "2026-12-12T03:15:24.000Z"
+  },
+  {
+    "id": "5a46ecee",
+    "name": "Monday Night Track League - Annual Affiliation 2027",
+    "type": "Track",
+    "region": "North West",
+    "venue": "National Cycling Centre, Manchester, Manchester",
+    "postcode": null,
+    "date": "2027-03-22",
+    "start_time": "00:00",
+    "url": "https://www.britishcycling.org.uk/events/details/344350/monday-night-track-league---annual-affiliation-2027",
+    "source": "Google Sheet",
+    "last_updated": "2026-12-25T03:15:25.000Z"
   },
   {
     "id": "805dc684",
