@@ -1,18 +1,5 @@
 [
   {
-    "id": "c38571e0",
-    "name": "Holiday Off Road Challenge",
-    "type": "Road",
-    "region": "West Midlands",
-    "venue": "Ackers Adventure, Golden Hillock Rd, Small Heath, Birmingham",
-    "postcode": null,
-    "date": "2026-12-28",
-    "start_time": "00:00",
-    "url": "https://www.britishcycling.org.uk/events/details/343408/holiday-off-road-challenge",
-    "source": "Google Sheet",
-    "last_updated": "2026-12-02T03:15:27.000Z"
-  },
-  {
     "id": "d40ad233",
     "name": "Mossley CRT Limitless",
     "type": "Road",
